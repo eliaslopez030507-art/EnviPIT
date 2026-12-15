@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us — Environmental Science PIT</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+    <div class="site-container">
+        <header class="topbar">
+            <div class="left-group">
+                <span class="logo">ENV PIT</span>
+                <span class="greeting" id="welcomeText">Welcome!</span>
+            </div>
+
+            <nav class="menu">
+                <a href="main.html">Overview</a>
+                <a href="about.html">About Me</a>
+                <a href="contact.html" class="active">Contact Us</a>
+                <button type="button" id="logoutBtn" class="logout-btn">Log Out</button>
+            </nav>
+        </header>
+
+        <section class="section-block">
+            <span class="kicker">FEEDBACK &amp; DIRECT GMAIL</span>
+            <h2>Contact Us</h2>
+
+            <div class="contact-grid">
+                <div class="info-card">
+                    <h3>Lopez, Elias Ni&ntilde;o &mdash; Details &amp; Socials</h3>
+                    <p><strong>Mobile Number:</strong> +63 961 030 6180</p>
+                    <p><strong>Gmail:</strong> eliaslopez030507@gmail.com</p>
+                    <p><strong>Facebook:</strong> Elias Lopez</p>
+                    <p><strong>Instagram / GitHub:</strong> [Insert Social Handles]</p>
+                </div>
+
+                <form class="contact-form" id="contactForm" data-lopez-email="eliaslopez030507@gmail.com">
+                    <input type="hidden" name="access_key" value="c7d35f77-ee1a-4fd8-95f5-ab25290a5c43">
+                    <input type="hidden" name="from_name" value="Environmental Science PIT Website">
+                    <input type="checkbox" name="botcheck" style="display:none;" tabindex="-1" autocomplete="off">
+
+                    <label for="senderName">Your Name</label>
+                    <input type="text" id="senderName" name="name" placeholder="Your name" required>
+
+                    <label for="senderEmail">Your Email (Optional, for replies)</label>
+                    <input type="email" id="senderEmail" name="email" placeholder="you@example.com">
+
+                    <label for="senderSubject">Subject</label>
+                    <input type="text" id="senderSubject" name="subject" placeholder="Feedback, Question, or Note" required>
+
+                    <label for="senderMessage">Feedback</label>
+                    <textarea id="senderMessage" name="message" rows="4" placeholder="Write your message or feedback about Lopez's PIT.." required></textarea>
+
+                    <button type="submit" class="send-btn" id="sendMsgBtn">Send Message</button>
+                    <p class="sent-note" id="sentNote" role="status" aria-live="polite"></p>
+                </form>
+            </div>
+
+            <div class="page-nav-row">
+                <a href="about.html" class="back-btn">&larr; Back to About Me</a>
+                <a href="main.html" class="next-btn">Return to Overview</a>
+            </div>
+        </section>
+
+        <footer class="foot">
+            <span>Environmental Science PIT &bull; Climate Change Impacts</span>
+            <span>Prepared by Lopez, Elias Ni&ntilde;o</span>
+        </footer>
+    </div>
+
+    <div class="modal-backdrop" id="logoutModal">
+        <div class="modal-box">
+            <h3 id="logoutModalTitle">Are you sure you want to sign out?</h3>
+            <p id="logoutStatusText">You will return to the Environmental Science PIT login screen.</p>
+            <div class="modal-actions" id="logoutActions">
+                <button type="button" class="btn-yes" id="confirmLogoutBtn">Yes</button>
+                <button type="button" class="btn-keep" id="cancelLogoutBtn">Keep Browsing</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

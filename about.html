@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me — Environmental Science PIT</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+    <div class="site-container">
+        <header class="topbar">
+            <div class="left-group">
+                <span class="logo">ENV PIT</span>
+                <span class="greeting" id="welcomeText">Welcome!</span>
+            </div>
+
+            <nav class="menu">
+                <a href="main.html">Overview</a>
+                <a href="about.html" class="active">About Me</a>
+                <a href="contact.html">Contact Us</a>
+                <button type="button" id="logoutBtn" class="logout-btn">Log Out</button>
+            </nav>
+        </header>
+
+        <section class="section-block">
+            <span class="kicker">STUDENT PROFILE</span>
+            <h2>About Me</h2>
+
+            <div class="about-layout">
+                <div class="profile-card">
+                    <div class="profile-top">
+                        <div class="photo-frame">
+                            <img src="elias_lopez.jpg" alt="Lopez, Elias Nino" class="profile-photo">
+                        </div>
+                        <div class="profile-identity">
+                            <p class="profile-bio"><strong>Name:</strong> Lopez, Elias Ni&ntilde;o</p>
+                            <p class="profile-bio"><strong>Course / Section:</strong> BSIT &amp; IT2R12</p>
+                            <p class="profile-bio"><strong>Mobile Number:</strong> +63 961 030 6180</p>
+                        </div>
+                    </div>
+
+                    <div class="profile-divider"></div>
+
+                    <p class="profile-bio"><strong>Subject:</strong> Environmental Science PIT</p>
+                    <p class="profile-bio"><strong>Topic:</strong> Climate Change Impacts</p>
+                    <p class="profile-copy">
+                        I am Lopez, Elias Ni&ntilde;o. I created this Environmental Science PIT project to share research
+                        on Climate Change Impacts, why it matters, and reliable sources for review.
+                    </p>
+                </div>
+
+                <div class="qr-card">
+                    <h3>Facebook QR</h3>
+                    <p class="qr-caption">Scan this <strong>QR Code below</strong> and let's stay connected together.</p>
+                    <div class="qr-frame">
+                        <img src="elias_facebook_qr.png" alt="QR Code for Lopez, Elias Nino" class="qr-image">
+                    </div>
+                </div>
+            </div>
+
+            <div class="page-nav-row">
+                <a href="details.html" class="back-btn">&larr; Back to Research &amp; Sources</a>
+                <a href="contact.html" class="next-btn">Next: Contact Us &rarr;</a>
+            </div>
+        </section>
+
+        <footer class="foot">
+            <span>Environmental Science PIT &bull; Climate Change Impacts</span>
+            <span>Prepared by Lopez, Elias Ni&ntilde;o</span>
+        </footer>
+    </div>
+
+    <div class="modal-backdrop" id="logoutModal">
+        <div class="modal-box">
+            <h3 id="logoutModalTitle">Are you sure you want to sign out?</h3>
+            <p id="logoutStatusText">You will return to the Environmental Science PIT login screen.</p>
+            <div class="modal-actions" id="logoutActions">
+                <button type="button" class="btn-yes" id="confirmLogoutBtn">Yes</button>
+                <button type="button" class="btn-keep" id="cancelLogoutBtn">Keep Browsing</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

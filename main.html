@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Climate Change Impacts — Environmental Science PIT</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+    <div class="site-container">
+        <header class="topbar">
+            <div class="left-group">
+                <span class="logo">ENV PIT</span>
+                <span class="greeting" id="welcomeText">Welcome!</span>
+            </div>
+
+            <nav class="menu">
+                <a href="main.html" class="active">Overview</a>
+                <a href="about.html">About Me</a>
+                <a href="contact.html">Contact Us</a>
+                <button type="button" id="logoutBtn" class="logout-btn">Log Out</button>
+            </nav>
+        </header>
+
+        <section class="hero">
+            <span class="kicker">ENVIRONMENTAL SCIENCE PIT</span>
+            <h1>Climate Change Impacts</h1>
+            <p class="tagline"><em>small shifts, wide-reaching consequences.</em></p>
+            <div class="rule"></div>
+            <p class="summary">
+                Climate change has far-reaching impacts on the environment, human health, and economies worldwide.
+                Rising temperatures, changing precipitation patterns, and increased frequency of extreme weather events
+                are some of the key consequences of climate change.
+            </p>
+            <p class="summary">
+                These changes can lead to habitat loss, food and water scarcity, and increased health risks.
+                It is crucial to take action to mitigate climate change and adapt to its impacts.
+            </p>
+            <div class="hero-actions">
+                <a href="details.html" class="next-btn">Next: Climate Change Research &amp; Sources &rarr;</a>
+            </div>
+        </section>
+
+        <footer class="foot">
+            <span>Environmental Science PIT &bull; Climate Change Impacts</span>
+            <span>Prepared by Lopez, Elias Ni&ntilde;o</span>
+        </footer>
+    </div>
+
+    <div class="modal-backdrop" id="logoutModal">
+        <div class="modal-box">
+            <h3>Are you sure you want to sign out?</h3>
+            <p>You will return to the Environmental Science PIT login screen.</p>
+            <div class="modal-actions">
+                <button type="button" class="btn-yes" id="confirmLogoutBtn">Yes</button>
+                <button type="button" class="btn-keep" id="cancelLogoutBtn">Keep Browsing</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
